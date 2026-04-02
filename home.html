@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Centre of Excellence | Kongu Engineering College</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#23005b",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#001848",
+              "tertiary": "#310079",
+              "on-secondary-fixed": "#001f24",
+              "primary-fixed": "#dae2ff",
+              "secondary-container": "#00e3fd",
+              "inverse-primary": "#b2c5ff",
+              "on-background": "#191c1e",
+              "surface-variant": "#e0e3e5",
+              "primary": "#002361",
+              "tertiary-fixed-dim": "#d1bcff",
+              "secondary-fixed-dim": "#00daf3",
+              "primary-container": "#00378e",
+              "secondary": "#006875",
+              "outline": "#747684",
+              "outline-variant": "#c4c5d5",
+              "primary-fixed-dim": "#b2c5ff",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-low": "#f2f4f6",
+              "secondary-fixed": "#9cf0ff",
+              "surface-tint": "#0c56d0",
+              "on-primary-fixed-variant": "#0040a2",
+              "surface": "#f7f9fb",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#5700c9",
+              "on-surface-variant": "#444653",
+              "on-secondary-container": "#00616d",
+              "on-surface": "#191c1e",
+              "on-primary-container": "#84a5ff",
+              "on-secondary-fixed-variant": "#004f58",
+              "tertiary-container": "#4b00b1",
+              "surface-container": "#eceef0",
+              "surface-bright": "#f7f9fb",
+              "inverse-on-surface": "#eff1f3",
+              "surface-dim": "#d8dadc",
+              "on-error-container": "#93000a",
+              "background": "#f7f9fb",
+              "tertiary-fixed": "#e9ddff",
+              "on-tertiary-container": "#b596ff",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "on-error": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.65);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      .hero-gradient {
+        background: radial-gradient(circle at top right, #dae2ff 0%, #f7f9fb 60%);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white font-headline">
+                Centre of Excellence
+            </div>
+<div class="hidden md:flex items-center gap-8 font-manrope tracking-tight font-medium">
+<a class="text-blue-700 dark:text-cyan-400 font-semibold border-b-2 border-blue-700 dark:border-cyan-400 pb-1" href="D:\coe\all pages\home.html">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\about_team.html">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\member.html">Members</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\Achievements.html">Achievements</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\contact_us.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-600 hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+<button class="p-2 text-slate-600 hover:opacity-80 transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+</button>
+<a class="bg-primary text-on-primary px-5 py-2 rounded-full font-medium text-sm hover:opacity-90 transition-all" href="D:\coe\all pages\gpu_login.html">
+                    GPU Login
+</a>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<main class="relative pt-32 pb-20 overflow-hidden hero-gradient">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+<div class="relative z-10">
+<span class="inline-block py-1 px-4 rounded-full bg-primary-fixed text-on-primary-fixed text-xs font-bold tracking-widest uppercase mb-6 font-label">
+                    KEC Innovation Hub
+                </span>
+<h1 class="text-6xl md:text-7xl font-extrabold font-headline text-primary tracking-tighter leading-tight mb-6">
+                    Innovate. <br/>Build. Lead.
+                </h1>
+<p class="text-xl text-on-surface-variant max-w-lg mb-10 leading-relaxed">
+                    Empowering the next generation of tech leaders through hands-on development, collaborative research, and breakthrough engineering at Kongu Engineering College.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-gradient-to-r from-primary to-secondary text-white rounded-full font-semibold shadow-xl shadow-primary/20 hover:scale-105 transition-transform">
+                        Explore Events
+                    </button>
+<button class="px-8 py-4 border border-white/30 text-white rounded-full font-semibold hover:bg-white/10 transition-colors">
+</div>
+</div>
+<div class="relative">
+<div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl transform rotate-1">
+<img alt="Advanced Computing Lab" class="w-full h-[500px] object-cover" data-alt="Modern server room with glowing blue neon lights and high-end workstation setups in a clean futuristic environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW9CCQyhFkczbqM_G3GaUc0a9Qm3i67LKYL7DfVFGXr2Co_89YSrixo-7D0HGUYYbzHb1epXaH1A7jJlhUyVdv9RVLYTg5uUJkD1Pbm1vZonpTRz7raWZBH74aLPT8R5FrEV_WYpzvdFDSQKewtfhHNgcW2FF5lwY0e3bh6wxOoyhZVW3nwgE2_c1p3Kp7X5GvOVp1vttATAh0qcZl7uWpcWVbuSRUPyxXJ3Dlo8iTO1Y5ofIGgqdfHg9Y668WTCWCSptr2Wand84"/>
+</div>
+<!-- Abstract Decorative Elements -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-fixed/30 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-primary-fixed/40 rounded-full blur-2xl -z-10"></div>
+</div>
+</div>
+</main>
+<!-- Impact Stats Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16 text-center max-w-2xl mx-auto">
+<span class="text-secondary font-bold tracking-widest uppercase text-xs font-label">Our Footprint</span>
+<h2 class="text-4xl font-headline font-bold text-on-background mt-2 tracking-tight">Our Impact in Numbers</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Member Card -->
+<div class="glass-card p-10 rounded-xl border border-white/40 shadow-sm hover:shadow-md transition-all group">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<div class="text-5xl font-bold font-headline text-primary mb-2">500+</div>
+<div class="text-on-surface-variant font-medium tracking-tight">Active Members</div>
+<p class="mt-4 text-sm text-outline leading-relaxed">A thriving community of developers, designers, and innovators collaborating daily.</p>
+</div>
+<!-- Events Card -->
+<div class="glass-card p-10 rounded-xl border border-white/40 shadow-sm hover:shadow-md transition-all group">
+<div class="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</div>
+<div class="text-5xl font-bold font-headline text-secondary mb-2">50+</div>
+<div class="text-on-surface-variant font-medium tracking-tight">Annual Events</div>
+<p class="mt-4 text-sm text-outline leading-relaxed">From hackathons to workshops, we drive continuous technical engagement throughout the year.</p>
+</div>
+<!-- Awards Card -->
+<div class="glass-card p-10 rounded-xl border border-white/40 shadow-sm hover:shadow-md transition-all group">
+<div class="w-12 h-12 rounded-lg bg-tertiary-container/10 flex items-center justify-center text-tertiary-container mb-6 group-hover:bg-tertiary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
+</div>
+<div class="text-5xl font-bold font-headline text-tertiary-container mb-2">20+</div>
+<div class="text-on-surface-variant font-medium tracking-tight">Awards Won</div>
+<p class="mt-4 text-sm text-outline leading-relaxed">Recognized excellence in national-level competitions and innovation challenges.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Featured Work -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-xs font-label">The Core Focus</span>
+<h2 class="text-4xl font-headline font-bold text-on-background mt-2 tracking-tight">Domains of Excellence</h2>
+</div>
+<p class="text-on-surface-variant max-w-sm mb-2">Pushing the boundaries of what's possible in modern engineering through specialized research and development.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[240px]">
+<!-- Large Card: AI/ML -->
+<div class="md:col-span-8 md:row-span-2 bg-white rounded-xl p-8 relative overflow-hidden group shadow-sm">
+<div class="relative z-10 h-full flex flex-col justify-end">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim animate-pulse"></span>
+<span class="text-xs font-bold text-secondary-fixed-dim tracking-widest uppercase">Research Core</span>
+</div>
+<h3 class="text-3xl font-headline font-bold text-primary mb-4">Artificial Intelligence &amp; GPU Computing</h3>
+<p class="text-on-surface-variant max-w-md">Our high-performance computing lab enables students to train complex neural networks and solve real-world optimization problems.</p>
+</div>
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-6xl text-primary/5" data-icon="neurology">neurology</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent z-0"></div>
+<img alt="AI Visualization" class="absolute inset-0 w-full h-full object-cover -z-10 group-hover:scale-110 transition-transform duration-700" data-alt="Abstract representation of a digital brain with glowing connections and data streams in shades of deep blue and cyan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAclqePA24B-Pgy2pqP2WfPqpqLHFYJDLyhTBk4UyOqMHtV2BYdyb9r4qv2YSR4fSa1XyNBWB_4y8DHS07Po1uaQHY0BwS3Y3uCAGpoYwRYHZppnCmbP4jVKWaz7d_6wXeiyqghdl1Oxqi6TWvtdm8rfOsxpQnygV7yeN-3yE7mkTY96hGDpD4dwJIU-9YGw3pzgJp51cqdUtzAJE-Ghkrsd8mGMZo7cTFJcvEgGR1AEerXZMhppTN1KDdVBCFb8y4kUTpEzg-t9HA"/>
+</div>
+<!-- Medium Card: Web3 -->
+<div class="md:col-span-4 md:row-span-1 bg-primary text-white rounded-xl p-8 flex flex-col justify-between overflow-hidden relative shadow-lg">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="hub">hub</span>
+<div>
+<h4 class="text-xl font-bold font-headline mb-1">Blockchain Tech</h4>
+<p class="text-sm opacity-80">Decentralized systems and smart contract architecture.</p>
+</div>
+</div>
+<!-- Medium Card: IoT -->
+<div class="md:col-span-4 md:row-span-1 bg-surface-container-highest rounded-xl p-8 flex flex-col justify-between hover:bg-surface-container transition-colors shadow-sm">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="settings_input_antenna">settings_input_antenna</span>
+<span class="text-xs font-bold bg-white px-2 py-1 rounded">IOT</span>
+</div>
+<div>
+<h4 class="text-xl font-bold font-headline mb-1 text-on-surface">Embedded Systems</h4>
+<p class="text-sm text-on-surface-variant">Building the bridges between physical hardware and digital control.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-24 px-6">
+<div class="max-w-5xl mx-auto bg-primary rounded-3xl p-12 md:p-20 text-center relative overflow-hidden">
+<!-- Decorative circle -->
+<div class="absolute -top-24 -right-24 w-64 h-64 border-[40px] border-white/5 rounded-full"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-white mb-6">Ready to shape the future?</h2>
+<p class="text-lg text-primary-fixed-dim max-w-2xl mx-auto mb-10">Join our community of over 500 innovators today and start building the projects of tomorrow.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-10 py-4 bg-white text-primary rounded-full font-bold shadow-lg hover:scale-105 transition-transform">
+                        Join COE Now
+                    </button>
+<button class="px-10 py-4 border border-white/30 text-white rounded-full font-bold hover:bg-white/10 transition-colors">
+                        View Curriculum
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full py-12 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-4">
+<div class="flex flex-col gap-2">
+<div class="text-lg font-bold text-blue-900 dark:text-white font-headline">Centre of Excellence</div>
+<div class="text-slate-500 dark:text-slate-400 font-inter text-sm antialiased uppercase tracking-widest text-[10px]">
+                    Kongu Engineering College
+                </div>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200 font-inter text-sm antialiased" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200 font-inter text-sm antialiased" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200 font-inter text-sm antialiased" href="#">KEC Portal</a>
+</div>
+<div class="text-slate-500 dark:text-slate-400 font-inter text-sm antialiased text-center md:text-right">
+                © 2024 Centre of Excellence, Kongu Engineering College.
+            </div>
+</div>
+</footer>
+<!-- Floating AI Chatbot Button -->
+<div class="fixed bottom-8 right-8 z-[100]">
+<button class="w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-2xl text-white hover:scale-110 transition-transform active:scale-95 group relative">
+<span class="material-symbols-outlined text-3xl" data-icon="smart_toy">smart_toy</span>
+<div class="absolute -top-12 right-0 bg-white px-3 py-1 rounded-lg text-xs font-bold text-primary shadow-lg border border-primary/10 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+                Ask COE Bot
+            </div>
+<!-- Pulse indicator -->
+<span class="absolute top-0 right-0 flex h-4 w-4">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-4 w-4 bg-secondary"></span>
+</span>
+</button>
+</div>
+</body></html>

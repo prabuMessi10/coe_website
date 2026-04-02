@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events &amp; Projects | Centre of Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#23005b",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#001848",
+              "tertiary": "#310079",
+              "on-secondary-fixed": "#001f24",
+              "primary-fixed": "#dae2ff",
+              "secondary-container": "#00e3fd",
+              "inverse-primary": "#b2c5ff",
+              "on-background": "#191c1e",
+              "surface-variant": "#e0e3e5",
+              "primary": "#002361",
+              "tertiary-fixed-dim": "#d1bcff",
+              "secondary-fixed-dim": "#00daf3",
+              "primary-container": "#00378e",
+              "secondary": "#006875",
+              "outline": "#747684",
+              "outline-variant": "#c4c5d5",
+              "primary-fixed-dim": "#b2c5ff",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-low": "#f2f4f6",
+              "secondary-fixed": "#9cf0ff",
+              "surface-tint": "#0c56d0",
+              "on-primary-fixed-variant": "#0040a2",
+              "surface": "#f7f9fb",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#5700c9",
+              "on-surface-variant": "#444653",
+              "on-secondary-container": "#00616d",
+              "on-surface": "#191c1e",
+              "on-primary-container": "#84a5ff",
+              "on-secondary-fixed-variant": "#004f58",
+              "tertiary-container": "#4b00b1",
+              "surface-container": "#eceef0",
+              "surface-bright": "#f7f9fb",
+              "inverse-on-surface": "#eff1f3",
+              "surface-dim": "#d8dadc",
+              "on-error-container": "#93000a",
+              "background": "#f7f9fb",
+              "tertiary-fixed": "#e9ddff",
+              "on-tertiary-container": "#b596ff",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "on-error": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #00e3fd;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 0 rgba(0, 227, 253, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white font-headline">
+                Centre of Excellence
+            </div>
+<div class="hidden md:flex items-center gap-8 font-manrope tracking-tight font-medium">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\home.html">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\about_team.html">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\member.html">Members</a>
+<a class="text-blue-700 dark:text-cyan-400 font-semibold border-b-2 border-blue-700 dark:border-cyan-400 pb-1" href="D:\coe\all pages\Achievements.html">Achievements</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="D:\coe\all pages\contact_us.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:opacity-80 transition-all duration-300">dark_mode</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:opacity-80 transition-all duration-300">smart_toy</span>
+<a class="bg-primary text-on-primary px-5 py-2 rounded-full font-medium text-sm hover:opacity-90 transition-all" href="D:\coe\all pages\gpu_login.html">
+                    GPU Login
+</a>
+</div>
+</div>
+</nav>
+<main class="pt-28 pb-20 max-w-7xl mx-auto px-6 space-y-32">
+<!-- Hero Section: Editorial Impact -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-7">
+<span class="text-secondary font-label font-semibold tracking-[0.2em] uppercase text-xs mb-4 block">Innovation Hub</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-primary leading-none">
+                    Building the <br/> <span class="text-secondary">Future Today.</span>
+</h1>
+</div>
+<div class="md:col-span-5 pb-2">
+<p class="text-on-surface-variant text-lg max-w-md">
+                    A curated collection of breakthrough student projects and upcoming technical symposia at the Centre of Excellence.
+                </p>
+</div>
+</section>
+<!-- Upcoming Events: Glassmorphism Bento -->
+<section>
+<div class="flex items-center gap-4 mb-10">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-primary">Upcoming Events</h2>
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Main Event Card -->
+<div class="md:col-span-2 glass-card rounded-xl p-8 border border-white/40 shadow-sm relative overflow-hidden group">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-6">
+<span class="pulse-dot"></span>
+<span class="font-label text-xs font-bold tracking-widest uppercase text-secondary">Featured Event</span>
+</div>
+<h3 class="font-headline text-4xl font-extrabold text-primary mb-4 leading-tight">National AI &amp; ML Summit 2024</h3>
+<p class="text-on-surface-variant mb-8 max-w-lg">Join global experts and researchers for a three-day intensive workshop on generative models and neural architecture search.</p>
+<div class="flex flex-wrap gap-6 items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">calendar_today</span>
+<span class="font-medium">October 24-26, 2024</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span class="font-medium">KEC Convention Centre</span>
+</div>
+</div>
+<button class="mt-10 bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-secondary transition-colors">Register Now</button>
+</div>
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[20rem] absolute -right-10 -top-10" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+</div>
+<!-- Secondary Event Cards -->
+<div class="space-y-6">
+<div class="glass-card rounded-xl p-6 border border-white/40 shadow-sm">
+<span class="text-xs font-bold text-outline uppercase tracking-wider mb-2 block">Workshop</span>
+<h4 class="font-headline text-xl font-bold text-primary mb-2">Edge Computing in IoT</h4>
+<p class="text-sm text-on-surface-variant mb-4">Nov 02 | 10:00 AM</p>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 group" href="#">
+                            Register Now <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="glass-card rounded-xl p-6 border border-white/40 shadow-sm">
+<span class="text-xs font-bold text-outline uppercase tracking-wider mb-2 block">Hackathon</span>
+<h4 class="font-headline text-xl font-bold text-primary mb-2">Web3 Decentralized Apps</h4>
+<p class="text-sm text-on-surface-variant mb-4">Nov 15 | 09:00 AM</p>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 group" href="#">
+                            Register Now <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Student Projects Showcase -->
+<section>
+<div class="flex items-center justify-between mb-10">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-primary">Student Projects</h2>
+<a class="text-sm font-semibold text-secondary hover:underline underline-offset-4 transition-all" href="#">View All Repositories</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 w-full bg-slate-200">
+<img alt="Code visualization" class="w-full h-full object-cover" data-alt="vibrant abstract digital network nodes and glowing connection lines on a dark background represent cloud computing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhcWRQoiOMza7xzyE8mggGNMqgQ-ICinUCWZdajZaRmmgIa6Dfi0wx-ypYOpoEJXEnJyjEqAvOJyaaNaTn4CMZm3SkwMbwLDrLig-WrNF2g8mFB4lMvbpyirQRmNjw3lXctypok3_nUXDJbd-bC_sounWCOJymVZZ4_o4xkPHC04Zw0RnPlrXypps-MN6hTDY0gCyA2v1X_LFYjz7urtaJ6fh12_KLlmMRmPC-7FOtFCMlPssbPTERiczUal3Vsyb3E71IYKrqhxs"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-4">
+<span class="px-2 py-1 bg-primary-fixed text-on-primary-fixed text-[10px] font-bold rounded uppercase">React</span>
+<span class="px-2 py-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold rounded uppercase">Firebase</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">EduSync Collaborative Pad</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Real-time collaborative code editor with integrated video conferencing for peer learning.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a young smiling man in a technical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgoaR7QUAwBAScR2yE7Z3qyWXIGIhLsd6sC8ezOyaNOljfKKpRG5eaCST1YD_b3cGPbQOm7Rd3h3gE_BVn3CQnNs5zKi9uJa4d685wM_4j9Y24vtYM52nHoPrwltfYQUXXO-gBl5Yugqh-_Q_ZFP4m-RjWoPmVM_aM6t83s7vy8bGodpcDKaT5u9U2_H44WAZEaUeB2PEn0mohq9-4WQVs4bIZuvR-X-BjGLyNrXwYj_zNHU8140FYy-mRcoYMcHAlvrV0p0z70Rw"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a confident woman in a modern tech office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBEwWNEKMUSbXN59-eVbSeZkmnIfvCmmrnx1nk4vguBV_P8jCRPp4XMduq3zmcHOCtKcNBZJQlXyJ4NkOQFz-OPPFvf5F04KVVJTVPplxK6AlEgtY-Az7do35tGGvus0kWTfi78WJ3tB-A4HB3Wu_pEaB-XoyfP-zsmQ3lQkNqIyLYdjnlTQh4Qv3V-gkqwt_YGJS_aC6T8vHC2itnbH89q4q5fMNHQ-mjvkFbZXv8FFQhSVXwOAGk7C-LCGetaEqUZ0GNx4Urvag"/>
+</div>
+</div>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300;">code</span>
+<span class="text-xs font-semibold">GitHub</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 w-full bg-slate-200">
+<img alt="Hardware circuit" class="w-full h-full object-cover" data-alt="macro close-up of high-tech glowing circuit board with blue neon light paths and futuristic processor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn7_1ZcsmHnLt3ktyufHYlZiiUCiRrBcUsXrbNOMSy8fKbhS8ueTGYjSciHp6T2oD581ClDGJ3H88PfOPf4TBye37dEfFu0KSmge5KOvHUF9-gdW7rOYscSCTCLlX2wUuOBhcEUZtWH-GiS6Q0Qtg186TYHVeU7Z_NxV1IUebqeIqh5z739hlUHFjodTlDY9lwfj3kapv6U68wsv9uHPgGIrnO0zFDF4nqo0EG53WaQqBqq4SJZIr2SRjK635eOvSp25Xm12JQ4so"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-4">
+<span class="px-2 py-1 bg-primary-fixed text-on-primary-fixed text-[10px] font-bold rounded uppercase">AI</span>
+<span class="px-2 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded uppercase">Python</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">VisionGuard Smart Traffic</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Autonomous traffic management system using YOLOv8 for vehicle detection and flow optimization.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="headshot of a male engineering student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO7J6XNIfD9-4x58gcJhAlORKQOJ8uGeDHBqffMXTKqC0MqPKt7qvylr-IMBU0VI4jKzw-2B1FVS8KP6b03bSDH0IeeBE-qD881QQbl4iLofgxtKO_KkiN9fL35XfKBGi1wFZKHW_JJvW3Dw-9G-94zQDf6j-RGRilt5E8zD4Z1HQMMG3HoKIi5S_ji-ZXfSKiroI2nen__iRJr8MCwxzL1diIGvfoNqDHBSEjvOEqetWQf1N-cNeSE39yoWSkDZLfdg2omVi_i3M"/>
+</div>
+</div>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300;">code</span>
+<span class="text-xs font-semibold">GitHub</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 w-full bg-slate-200">
+<img alt="Robotics arm" class="w-full h-full object-cover" data-alt="industrial robotic arm performing precise movements in a clean high-tech laboratory environment with soft laboratory lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWL2iN-EprYB_SvfFDcFU4uEEPlplbuWsU472V7NEgjjv13oISihSw3808YoN7gL44dUuCq5Ghcu31iZIEPhpOk8YPTVSe88nyK23dUY5--Je9xGzc3b8LwauXp_Y9Q1T0-6cJG_R98bnvIqHntuU-nvTS-RDreu6wCRV9hCRcsLQxhW3XuElNe5iapEodZSk3DwK4IpQVioPaRBGT0IDtLdrcGJzCmOgv1L9BWQKKUCTQ-ICb0fRDonbZM13B_jPq0NVkEnIa5v0"/>
+</div>
+<div class="p-6">
+<div class="flex gap-2 mb-4">
+<span class="px-2 py-1 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold rounded uppercase">IoT</span>
+<span class="px-2 py-1 bg-outline-variant/20 text-on-surface-variant text-[10px] font-bold rounded uppercase">C++</span>
+</div>
+<h3 class="font-headline text-xl font-bold text-primary mb-2">BioPulse Remote Monitor</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Low-cost wearable device for remote monitoring of vital signs in rural health centers.</p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a technical student" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZKRLb-kmjPLHIvJ13kgbbez4gd7YZy4wxVPeTn2bDzRgPRDuAcqX8qS4Ys9LB5swaZFA9ML2IhqP12UeCWgnIRU1KWykFPkqEuCuQHbX0EXW3TrLkbQzZ8oj8e6tQnfHX_ud8zoj9z6HMZ6CxNl4LGmiQa5lzflU3YCa-ApLiURGjE__QN395EA4BR2ik54dW9Gl65zfSUU791X8IQCN8nN3-tRisPIR_yRS1jov261U3W9PZC-aDadR753oGwSW7-bg1-En7TAQ"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="headshot of a student researcher in a bright room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTXsxIQ5s9jOQwCZkaVgcuG7ZeJZ3tN0CJhJVtRZgiiWnsCq1a2Jvco39r3htRR0p4nNZMepUhWVmtUsYny6OTTrfDeFR5SqtpQ1PyPcf_KDHl5HH9O-4ppoZks0Z-XBx3kt-jlIyAlec283B9E2SsJylBDF6nDh3N5AznODUVC_OrrkwYwHDMQJtTGazVnXuh5XO2QttYHvD12CBITaiy6cncdde1N-pfcnUX9Ky3KyiNvjM_2pGPsYbAzeV546yODk9TwYG3MLE"/>
+</div>
+</div>
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'wght' 300;">code</span>
+<span class="text-xs font-semibold">GitHub</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Past Highlights: Tonal Layering Gallery -->
+<section>
+<div class="flex flex-col items-center text-center mb-16">
+<span class="text-secondary font-label font-bold tracking-widest text-xs mb-3">GALLERY</span>
+<h2 class="font-headline text-4xl font-extrabold text-primary mb-4 tracking-tight">Past Highlights</h2>
+<p class="text-on-surface-variant max-w-2xl">A visual journey through our previous symposiums, hackathons, and collaborative technical workshops.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="col-span-2 row-span-2 overflow-hidden rounded-xl bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="large tech conference audience watching a speaker on stage with vibrant blue stage lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz8DVVe5GFfvaLIBvvMkT3rgm41UtMwveUGlPh0g-vEUGuqBQLu3cRdBDKw-skQTxuy7lFvuqBG53pGtlg5X9NrI6JOvJZJLreyBYMRhPUgjKuA85Isy6AZJY7br7pFgV4qDFOLpnsZ6KpfGaNe0TPDrEzkdiy2DVm1VhC5GnwCjJyX6Ly8a-zyU9dPOBZZ3iIucgdC4gtCMIzmb8W_OKd8h_8va_TpjcvNGnbVFdtC3w5vfIyydCVOuwQp4ue41zbxxQX3PnnWVI"/>
+</div>
+<div class="col-span-1 row-span-1 overflow-hidden rounded-xl bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="close-up of students working together around a laptop in a brightly lit modern workshop space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABGJkapSOusXfSTNMVLkOSOuBcjtVexVnmSVa3V0uP0xI2xhPDD8UzkNBjfVJRpU50JNAWFI8Drauxj5WcCfg3T0yjtbzApNJiZMJdipkndvZh8KEO54Jd6h2dv6vbLTe2GSUqpMPZgfZbcuGd75UNS4MlDtL0LWSWBHpYSYHPuHMdSu4EKW4cTzNwjFyKt6-3T0q5fimr1wxod3NuDJ85uiCxNR4AbBcOxoDy-ypz3VGBwecMq2FjptKDXSTrFBpAquEaj11G8TE"/>
+</div>
+<div class="col-span-1 row-span-2 overflow-hidden rounded-xl bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="a group of diverse young people collaborating on a design project at a desk with large monitors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM3nGRxloepoFjvP1EQ-LsjL1PiThVtz36vkxvHENFDxgY-a5bmTGRXdoz3ddQfrOylPrEmw-dcRif2C-Hi4SaTkOTbxCZMrWSbz0J5Ykgawa35OL8uqEfwTOqABI0iZwfEMnrvtqrhWYibLeCTljtxRLzcSFPbd9DRAM-sK6AmsAYcbvaM-4CSFdu4QMUS06HLPgXonpIo1yWcOSdB8HstzNChSQrMzrMuzoMfi7JEUoJ7UD_U046VDhwx1O6nq3Z3vJlt-pxR18"/>
+</div>
+<div class="col-span-1 row-span-1 overflow-hidden rounded-xl bg-surface-container group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="overhead view of creative team meeting with sticky notes and laptops on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbQf23perTgoN7E3uuzAypHfkAQYLcHyb7RgO2Xw9Il118JinAYJAGrlFDGnzGAG8dNof7HeXaCf6_YYlQPZpX4LORnn8nn36hXUIcqOG-xPjI5YKnVU9pCHYwIaRAGE3ORAF7D9fpJlngitryZpV0DgLG1taYxbI9JsmgPCn-Hq7z8etujJ_QSuPWLjRwa1oz62X87KqikihDlof7br9ns8w3EbQLTxv6SF9VHejpmurdkcxW0qH9qiI9ZUcYdVy08SIXWD27NeU"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-4 font-inter text-sm antialiased">
+<div class="text-lg font-bold text-blue-900 dark:text-white">
+                Centre of Excellence
+            </div>
+<div class="text-slate-500 dark:text-slate-400">
+                © 2024 Centre of Excellence, Kongu Engineering College.
+            </div>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all duration-200" href="#">KEC Portal</a>
+</div>
+</div>
+</footer>
+</body></html>

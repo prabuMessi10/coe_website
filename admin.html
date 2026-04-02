@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard | Centre of Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed": "#23005b",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#001848",
+              "tertiary": "#310079",
+              "on-secondary-fixed": "#001f24",
+              "primary-fixed": "#dae2ff",
+              "secondary-container": "#00e3fd",
+              "inverse-primary": "#b2c5ff",
+              "on-background": "#191c1e",
+              "surface-variant": "#e0e3e5",
+              "primary": "#002361",
+              "tertiary-fixed-dim": "#d1bcff",
+              "secondary-fixed-dim": "#00daf3",
+              "primary-container": "#00378e",
+              "secondary": "#006875",
+              "outline": "#747684",
+              "outline-variant": "#c4c5d5",
+              "primary-fixed-dim": "#b2c5ff",
+              "on-primary": "#ffffff",
+              "surface-container-highest": "#e0e3e5",
+              "surface-container-low": "#f2f4f6",
+              "secondary-fixed": "#9cf0ff",
+              "surface-tint": "#0c56d0",
+              "on-primary-fixed-variant": "#0040a2",
+              "surface": "#f7f9fb",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#5700c9",
+              "on-surface-variant": "#444653",
+              "on-secondary-container": "#00616d",
+              "on-surface": "#191c1e",
+              "on-primary-container": "#84a5ff",
+              "on-secondary-fixed-variant": "#004f58",
+              "tertiary-container": "#4b00b1",
+              "surface-container": "#eceef0",
+              "surface-bright": "#f7f9fb",
+              "inverse-on-surface": "#eff1f3",
+              "surface-dim": "#d8dadc",
+              "on-error-container": "#93000a",
+              "background": "#f7f9fb",
+              "tertiary-fixed": "#e9ddff",
+              "on-tertiary-container": "#b596ff",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "on-error": "#ffffff",
+              "surface-container-high": "#e6e8ea",
+              "inverse-surface": "#2d3133"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 py-4">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white">Centre of Excellence</div>
+<nav class="hidden md:flex items-center gap-8 font-manrope tracking-tight font-medium">
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="#">Members</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="#">Achievements</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-600 hover:opacity-80 cursor-pointer">dark_mode</span>
+<span class="material-symbols-outlined text-slate-600 hover:opacity-80 cursor-pointer">smart_toy</span>
+<button class="bg-primary text-white px-5 py-2 rounded-full font-medium text-sm hover:opacity-90 transition-all">GPU Login</button>
+</div>
+</div>
+</header>
+<div class="flex pt-20 min-h-screen">
+<!-- Sidebar Navigation -->
+<aside class="w-64 bg-surface-container-low hidden lg:flex flex-col p-6 gap-8 fixed h-[calc(100vh-80px)] overflow-y-auto">
+<div class="flex flex-col gap-2">
+<p class="text-[10px] uppercase tracking-[2px] font-bold text-outline ml-3 mb-2">Main Menu</p>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary-container text-on-primary-container font-semibold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-sm">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-sm">Events</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-sm">Members</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">assignment_ind</span>
+<span class="text-sm">Registrations</span>
+</a>
+</div>
+<div class="mt-auto pt-6 flex flex-col gap-2 border-t border-outline-variant/10">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm">Settings</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-3 mt-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="portrait of a professional male administrator in a clean modern office setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr7N2pWZcvX8_ivuwQxpXSQlZ01hxJcB0U93sgKp6VyY0KWLypQ5cueIs9YPy80OKk4dzbKUnTzgPw5k1KBURdcf67wGoJmeCwivyJXUwhkAg-BkxNeCbNaGqp8cLomLx4dx2vuCFfFHy78Rt6kZJlM22u4-Vm89IhqXUEuC5OQgpp3WGi4AdCmTFyHDuR1XhRv0Rc29a1qMvtuv4RVf-TVoDlfyoGMtOqtA8_JkCTBZnN5egoKsjuopZ0Trd-i-dB86xLHmhsVZQ"/>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-on-surface">Admin User</span>
+<span class="text-[10px] text-outline">System Director</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 lg:ml-64 p-6 md:p-10 bg-surface">
+<!-- Header Section -->
+<div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<p class="text-xs uppercase tracking-[2px] font-bold text-secondary mb-2">Executive Overview</p>
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface">COE Command Center</h1>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-6 py-2.5 rounded-full bg-surface-container-highest text-on-surface text-sm font-semibold hover:bg-surface-variant transition-all">
+<span class="material-symbols-outlined text-lg">download</span> Export Reports
+                    </button>
+<button class="flex items-center gap-2 px-6 py-2.5 rounded-full bg-gradient-to-br from-primary to-secondary text-white text-sm font-semibold shadow-lg shadow-primary/20 hover:scale-[1.02] transition-all">
+<span class="material-symbols-outlined text-lg">add</span> New Action
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Stats -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-lg bg-primary/5 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded-full">+12%</span>
+</div>
+<h3 class="text-slate-500 text-sm font-medium">Total Members</h3>
+<p class="text-3xl font-extrabold mt-1">2,482</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-lg bg-secondary/5 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">event_available</span>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded-full">+4%</span>
+</div>
+<h3 class="text-slate-500 text-sm font-medium">Active Events</h3>
+<p class="text-3xl font-extrabold mt-1">18</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-lg bg-tertiary/5 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">pending_actions</span>
+</div>
+<span class="text-xs font-bold text-amber-600 bg-amber-50 px-2 py-1 rounded-full">8 Pending</span>
+</div>
+<h3 class="text-slate-500 text-sm font-medium">Registrations</h3>
+<p class="text-3xl font-extrabold mt-1">142</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 rounded-lg bg-secondary-container/10 text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">memory</span>
+</div>
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+<span class="text-xs font-bold text-secondary">Live</span>
+</div>
+</div>
+<h3 class="text-slate-500 text-sm font-medium">GPU Utilization</h3>
+<p class="text-3xl font-extrabold mt-1">84%</p>
+</div>
+</div>
+<!-- Visualization & Action Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-10">
+<!-- Member Growth Chart Placeholder -->
+<div class="lg:col-span-2 bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-xl font-bold tracking-tight">Member Growth Dynamics</h2>
+<select class="bg-surface-container-low border-none rounded-lg text-xs font-bold px-4 py-2 focus:ring-secondary">
+<option>Last 6 Months</option>
+<option>Last Year</option>
+</select>
+</div>
+<div class="h-64 flex items-end gap-3 px-2">
+<!-- Simulated Bar Chart -->
+<div class="flex-1 bg-surface-container-high rounded-t-lg h-[40%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">420</div>
+</div>
+<div class="flex-1 bg-surface-container-high rounded-t-lg h-[65%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">680</div>
+</div>
+<div class="flex-1 bg-primary rounded-t-lg h-[85%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">920</div>
+</div>
+<div class="flex-1 bg-surface-container-high rounded-t-lg h-[55%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">590</div>
+</div>
+<div class="flex-1 bg-surface-container-high rounded-t-lg h-[95%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">1100</div>
+</div>
+<div class="flex-1 bg-secondary rounded-t-lg h-[75%] hover:bg-primary-container transition-all group relative">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">840</div>
+</div>
+</div>
+<div class="flex justify-between mt-4 px-2 text-[10px] font-bold text-outline uppercase tracking-wider">
+<span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+</div>
+</div>
+<!-- Manage Roles Form -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">admin_panel_settings</span>
+<h2 class="text-xl font-bold tracking-tight">Quick Role Manager</h2>
+</div>
+<form class="space-y-4">
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Member Name</label>
+<input class="w-full bg-white border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary-container" placeholder="Search member..." type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">New Role</label>
+<select class="w-full bg-white border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary-container">
+<option>Core Team</option>
+<option>Lead Developer</option>
+<option>Coordinator</option>
+<option>Contributor</option>
+</select>
+</div>
+<button class="w-full mt-4 py-3 rounded-xl bg-on-background text-white font-bold text-sm hover:opacity-90 transition-all" type="button">Update Permissions</button>
+</form>
+</div>
+</div>
+<!-- Recent Registrations Table -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden mb-10">
+<div class="px-8 py-6 flex justify-between items-center border-b border-outline-variant/5">
+<h2 class="text-xl font-bold tracking-tight">Recent Registrations</h2>
+<button class="text-sm font-bold text-primary hover:underline underline-offset-4">View All Members</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-8 py-4 text-[10px] uppercase tracking-[2px] font-bold text-outline">Member</th>
+<th class="px-8 py-4 text-[10px] uppercase tracking-[2px] font-bold text-outline">Department</th>
+<th class="px-8 py-4 text-[10px] uppercase tracking-[2px] font-bold text-outline">Date Joined</th>
+<th class="px-8 py-4 text-[10px] uppercase tracking-[2px] font-bold text-outline">Status</th>
+<th class="px-8 py-4 text-[10px] uppercase tracking-[2px] font-bold text-outline text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-xs font-bold text-blue-700">AR</div>
+<div>
+<p class="text-sm font-bold">Arjun Raghav</p>
+<p class="text-xs text-outline">arjun.coe@kec.edu</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-4 text-sm">Computer Science</td>
+<td class="px-8 py-4 text-sm">Oct 12, 2023</td>
+<td class="px-8 py-4">
+<span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-bold">APPROVED</span>
+</td>
+<td class="px-8 py-4 text-right">
+<button class="material-symbols-outlined text-outline hover:text-on-surface">more_vert</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-purple-100 flex items-center justify-center text-xs font-bold text-purple-700">SP</div>
+<div>
+<p class="text-sm font-bold">Sruthi Priya</p>
+<p class="text-xs text-outline">sruthi.ai@kec.edu</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-4 text-sm">Artificial Intelligence</td>
+<td class="px-8 py-4 text-sm">Oct 14, 2023</td>
+<td class="px-8 py-4">
+<span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-[10px] font-bold">PENDING</span>
+</td>
+<td class="px-8 py-4 text-right">
+<button class="material-symbols-outlined text-outline hover:text-on-surface">more_vert</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-8 py-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-cyan-100 flex items-center justify-center text-xs font-bold text-cyan-700">KV</div>
+<div>
+<p class="text-sm font-bold">Karthick V.</p>
+<p class="text-xs text-outline">karthick.ece@kec.edu</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-4 text-sm">Electronics &amp; Comm</td>
+<td class="px-8 py-4 text-sm">Oct 15, 2023</td>
+<td class="px-8 py-4">
+<span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-[10px] font-bold">APPROVED</span>
+</td>
+<td class="px-8 py-4 text-right">
+<button class="material-symbols-outlined text-outline hover:text-on-surface">more_vert</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Add Event Form -->
+<div class="bg-surface-container-lowest p-10 rounded-2xl shadow-sm border border-outline-variant/10">
+<div class="mb-8">
+<h2 class="text-2xl font-extrabold tracking-tight">Host New Event</h2>
+<p class="text-sm text-outline mt-1">Fill in the details to broadcast a new workshop or seminar to members.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-6">
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Event Title</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-secondary" placeholder="e.g., Quantum Computing Workshop" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Date</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-secondary" type="date"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Time</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-secondary" type="time"/>
+</div>
+</div>
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Category</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-outline text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">Workshop</button>
+<button class="px-4 py-2 rounded-full border border-outline text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">Hackathon</button>
+<button class="px-4 py-2 rounded-full border border-outline text-xs font-bold hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">Seminar</button>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Description</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-sm focus:ring-2 focus:ring-secondary" placeholder="Briefly describe the event goals and requirements..." rows="4"></textarea>
+</div>
+<div>
+<label class="block text-xs font-bold text-outline mb-2 uppercase tracking-wide">Banner Image</label>
+<div class="border-2 border-dashed border-outline-variant rounded-xl p-8 flex flex-col items-center justify-center gap-2 hover:bg-surface-container-low transition-all cursor-pointer">
+<span class="material-symbols-outlined text-outline text-3xl">upload_file</span>
+<p class="text-xs font-bold text-outline">Click to upload or drag and drop</p>
+</div>
+</div>
+<div class="flex justify-end gap-4 pt-4">
+<button class="px-8 py-3 rounded-xl font-bold text-sm text-on-surface-variant hover:bg-surface-container transition-all">Discard</button>
+<button class="px-10 py-3 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/20 hover:scale-[1.02] transition-all">Publish Event</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-8 gap-4">
+<div class="text-lg font-bold text-blue-900 dark:text-white">Centre of Excellence</div>
+<p class="font-inter text-sm antialiased text-slate-500 dark:text-slate-400">© 2024 Centre of Excellence, Kongu Engineering College.</p>
+<div class="flex gap-6 font-inter text-sm antialiased">
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-cyan-300 underline-offset-4 hover:underline transition-all" href="#">KEC Portal</a>
+</div>
+</div>
+</footer>
+</body></html>
